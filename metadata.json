@@ -1,0 +1,6 @@
+{
+  "name": "SOF Olympiad Prep",
+  "description": "Study and practice for SOF Olympiads (NSO, IMO, IEO, NCO, IGKO, ISSO) with 1 free full mock paper per day, detailed step-by-step solutions, and an upcoming Unlimited Scholar Plan for $10/month.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

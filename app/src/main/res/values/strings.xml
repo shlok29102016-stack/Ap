@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SOF Olympiad Prep</string>
+    <string name="nav_home">Papers</string>
+    <string name="nav_study">Revision</string>
+    <string name="nav_history">Analytics</string>
+    <string name="nav_unlimited">Unlimited</string>
+    <string name="free_daily_plan_badge">FREE PLAN • 1 PAPER / DAY</string>
+    <string name="coming_soon_unlimited_title">Unlimited Scholar Plan — Coming Soon</string>
+    <string name="coming_soon_unlimited_price">$10 / month</string>
+    <string name="start_paper_cta">Start Full Paper</string>
+    <string name="review_solutions_cta">Review Solutions</string>
+    <string name="submit_paper_cta">Submit OMR Sheet</string>
+</resources>
